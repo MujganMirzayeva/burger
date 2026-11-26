@@ -242,19 +242,26 @@ h1, h2, h3, .logo {
 .booking-section button {
     width: 170px;
 }
+.testimonial-section .col-lg-6 {
+    display: flex;
+}
 .testimonial-section {
     padding: 60px 0;
 }
-
-.testimonial-box {
+.testimonial-section .testimonial-box {
     background-color: #222831;
     color: white;
     padding: 25px;
     border-radius: 5px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
 }
 
-.testimonial-box p {
+.testimonial-section .testimonial-box p {
     line-height: 1.7;
+    margin-bottom: auto;
 }
 
 .testimonial-box h5 {
